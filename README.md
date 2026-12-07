@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR DPIA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-dpia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-dpia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-dpia?style=flat-square)](LICENSE.md)
+
 GDPR data protection impact assessments (DPIA, Art. 35) for [Laravel for Go](https://go.laravel.com): describe a processing activity's necessity, score its risks (likelihood x impact, 1 to 3, LINDDUN threats) before and after the measures, record the DPO opinion, approve it and review it periodically; a high residual risk calls for prior consultation of the supervisory authority (Art. 36). `Candidates` lists the [laravel-go-gdpr-records](https://github.com/jeffersongoncalves/laravel-go-gdpr-records) activities that likely need one (Art. 35(3)(b)).
 
 Go port of [jeffersongoncalves/laravel-gdpr-dpia](https://github.com/jeffersongoncalves/laravel-gdpr-dpia).
